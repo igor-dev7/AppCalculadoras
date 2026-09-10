@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundo: vermelho da marca derretendo em preto -->
+    <color name="vermelho_topo">#FF78090F</color>
+    <color name="vinho_meio">#FF250305</color>
+    <color name="preto">#FF000000</color>
+
+    <!-- Superfícies -->
+    <color name="campo">#FF181416</color>
+    <color name="campo_focado">#FF2C1A1D</color>
+    <color name="campo_borda">#FF6B2126</color>
+    <color name="cartao">#FF141011</color>
+    <color name="cartao_borda">#FF2C2325</color>
+    <color name="divisor">#FF261F21</color>
+
+    <!-- Texto -->
+    <color name="branco">#FFFFFFFF</color>
+    <color name="texto_apoio">#FFA79FA1</color>
+    <color name="texto_fraco">#FF7C7376</color>
+    <color name="tinta">#FF0A0A0C</color>
+
+    <!-- Blocos de ícone -->
+    <color name="tile_aco">#FF2E2629</color>
+    <color name="tile_verde">#FF11361F</color>
+    <color name="tile_areia">#FF3A2A10</color>
+    <color name="tile_vermelho">#FF3B1417</color>
+    <color name="icone_aco">#FFD2C7CA</color>
+    <color name="icone_verde">#FF7FE0A8</color>
+    <color name="icone_areia">#FFF0C27B</color>
+
+    <!-- Estados -->
+    <color name="status_ok">#FF6FE3A3</color>
+    <color name="status_alerta">#FFF3C87A</color>
+    <color name="status_erro">#FFFF8B84</color>
+    <color name="status_neutro">#FF7C7376</color>
+</resources>

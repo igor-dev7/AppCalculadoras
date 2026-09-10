@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Calculadoras</string>
+
+    <string name="splash_assinatura">Calculadoras da turma</string>
+
+    <!-- ===== Login ===== -->
+    <string name="login_titulo">Entrar</string>
+    <string name="login_subtitulo">Acesse com seu usuário para usar as calculadoras</string>
+    <string name="login_usuario">Usuário</string>
+    <string name="login_senha">Senha</string>
+    <string name="login_ajuda_usuario">Use o usuário da turma: aluno</string>
+    <string name="login_ajuda_senha">Senha: 1234</string>
+    <string name="login_entrar">Continuar</string>
+    <string name="login_erro_vazio">Preencha usuário e senha</string>
+    <string name="login_erro_invalido">Usuário ou senha incorretos</string>
+
+    <!-- ===== Menu ===== -->
+    <string name="menu_saudacao">Olá, %1$s</string>
+    <string name="menu_subtitulo">Escolha uma calculadora para começar</string>
+    <string name="menu_imc_titulo">Índice de massa corporal</string>
+    <string name="menu_imc_descricao">Peso e altura para o seu IMC</string>
+    <string name="menu_idade_titulo">Idade</string>
+    <string name="menu_idade_descricao">Anos, meses e dias vividos</string>
+    <string name="menu_media_titulo">Média final</string>
+    <string name="menu_media_descricao">Notas, faltas e situação na disciplina</string>
+    <string name="menu_imc_titulo_curto">IMC</string>
+    <string name="menu_sair_titulo">Sair</string>
+    <string name="menu_sair_descricao">Encerrar a sessão e voltar ao login</string>
+    <string name="cd_abrir">Abrir</string>
+    <string name="cd_voltar">Voltar</string>
+    <string name="cd_marca">Fatec Zona Sul</string>
+
+    <!-- ===== Botões comuns ===== -->
+    <string name="bt_calcular">Calcular</string>
+    <string name="bt_limpar">Limpar campos</string>
+    <string name="msg_campos_limpos">Campos limpos</string>
+    <string name="msg_preencha_campos">Preencha todos os campos</string>
+    <string name="valor_vazio">—</string>
+
+    <!-- ===== IMC ===== -->
+    <string name="imc_titulo">IMC</string>
+    <string name="imc_subtitulo">Informe peso e altura para calcular o índice de massa corporal</string>
+    <string name="imc_peso">Peso (kg)</string>
+    <string name="imc_altura">Altura (m)</string>
+    <string name="imc_ajuda_peso">Use ponto para os decimais. Ex.: 72.5</string>
+    <string name="imc_ajuda_altura">Em metros. Ex.: 1.75</string>
+    <string name="imc_label_resultado">Seu IMC</string>
+    <string name="imc_erro_valores">Peso e altura precisam ser maiores que zero</string>
+    <string name="imc_magreza">Abaixo do peso</string>
+    <string name="imc_normal">Peso normal</string>
+    <string name="imc_sobrepeso">Sobrepeso</string>
+    <string name="imc_obesidade_1">Obesidade grau I</string>
+    <string name="imc_obesidade_2">Obesidade grau II</string>
+    <string name="imc_obesidade_3">Obesidade grau III</string>
+    <string name="imc_faixa">Faixa de referência da OMS</string>
+    <string name="formato_imc">%1$.1f</string>
+
+    <!-- ===== Idade ===== -->
+    <string name="idade_titulo">Idade</string>
+    <string name="idade_subtitulo">Informe os anos e veja sua idade em anos, meses e dias</string>
+    <string name="idade_ano_atual">Ano atual</string>
+    <string name="idade_ano_nascimento">Ano de nascimento</string>
+    <string name="idade_ajuda_atual">Já preenchido com o ano do aparelho</string>
+    <string name="idade_ajuda_nascimento">Quatro dígitos. Ex.: 1998</string>
+    <string name="idade_label_resultado">Sua idade</string>
+    <string name="idade_anos">anos</string>
+    <string name="idade_meses">Em meses</string>
+    <string name="idade_dias">Em dias</string>
+    <string name="idade_erro_invalido">Digite anos com 4 dígitos</string>
+    <string name="idade_erro_futuro">O nascimento não pode ser depois do ano atual</string>
+    <string name="idade_nota">Cálculo por anos completos: meses = anos × 12 e dias = anos × 365</string>
+    <string name="formato_meses">%1$d meses</string>
+    <string name="formato_dias">%1$d dias</string>
+
+    <!-- ===== Média final ===== -->
+    <string name="media_titulo">Média final</string>
+    <string name="media_subtitulo">Informe as duas notas e o total de faltas na disciplina</string>
+    <string name="media_nota1">Nota 1</string>
+    <string name="media_nota2">Nota 2</string>
+    <string name="media_faltas">Faltas</string>
+    <string name="media_ajuda_notas">De 0 a 10, com ponto nos decimais</string>
+    <string name="media_ajuda_faltas">Limite de 20 faltas para aprovação</string>
+    <string name="media_label_resultado">Nota final</string>
+    <string name="media_aprovado">Aprovado</string>
+    <string name="media_reprovado_frequencia">Reprovado por frequência</string>
+    <string name="media_reprovado_nota">Reprovado por nota</string>
+    <string name="media_reprovado_ambos">Reprovado por nota e frequência</string>
+    <string name="formato_nota_final">%1$.1f</string>
+</resources>

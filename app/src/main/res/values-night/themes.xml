@@ -1,0 +1,87 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.AppIdade" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/branco</item>
+        <item name="colorOnPrimary">@color/tinta</item>
+        <item name="android:windowBackground">@color/preto</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/branco</item>
+        <item name="android:textColorHint">@color/texto_fraco</item>
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="fontFamily">@font/coolvetica</item>
+    </style>
+
+    <style name="Theme.AppIdade" parent="Base.Theme.AppIdade" />
+
+    <!-- A janela de launch já nasce com o fundo da splash, sem piscar o que estava atrás -->
+    <style name="Theme.AppIdade.Splash" parent="Theme.AppIdade">
+        <item name="android:windowBackground">@drawable/bg_tela</item>
+    </style>
+
+    <!-- ===== Tipografia ===== -->
+    <style name="Texto.Titulo" parent="">
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="Texto.Subtitulo" parent="">
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:textColor">@color/texto_apoio</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:paddingTop">6dp</item>
+    </style>
+
+    <style name="Texto.Ajuda" parent="">
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:textColor">@color/texto_fraco</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingLeft">4dp</item>
+        <item name="android:paddingTop">8dp</item>
+    </style>
+
+    <!-- ===== Campo de texto ===== -->
+    <style name="Campo" parent="">
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:background">@drawable/bg_campo</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textColorHint">@color/texto_fraco</item>
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="fontFamily">@font/coolvetica</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:minHeight">62dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingRight">20dp</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+    <!-- ===== Botões ===== -->
+    <style name="Botao.Branco" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:minHeight">62dp</item>
+        <item name="cornerRadius">31dp</item>
+        <item name="backgroundTint">@color/branco</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Botao.Fantasma" parent="Widget.Material3.Button.TextButton">
+        <item name="android:fontFamily">@font/coolvetica</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="cornerRadius">27dp</item>
+        <item name="android:textColor">@color/texto_apoio</item>
+    </style>
+</resources>
