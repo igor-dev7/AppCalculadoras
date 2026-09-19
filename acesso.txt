@@ -1,0 +1,16 @@
+App Calculadoras — Fatec Zona Sul
+Dados de acesso
+
+O app abre numa splash com a logo da Fatec e vai para a tela de login.
+Para entrar, use:
+
+    Usuário: aluno
+    Senha:   1234
+
+Depois do login, o menu dá acesso às três calculadoras:
+
+    IMC          — peso / altura², classificado pela tabela da OMS
+    Idade        — idade em anos completos, convertida para meses e dias
+    Média final  — média das duas notas e situação, considerando as faltas
+
+O botão "Sair" no menu encerra a sessão e volta para o login.
