@@ -1,6 +1,7 @@
 # Calculadoras — Fatec Zona Sul
 
-App Android em Kotlin feito na disciplina de desenvolvimento mobile. Abre numa splash com a
+App Android em Kotlin feito na disciplina de desenvolvimento mobile do curso de Análise e
+Desenvolvimento de Sistemas. Abre numa splash com a
 marca da Fatec, pede login e leva a um menu com três calculadoras.
 
 ## Telas
@@ -29,19 +30,18 @@ Regra da média (vinda do projeto `AppMediaFinal`): aprovado com média **≥ 6*
 
 ## Rodando o projeto
 
-Abra no Android Studio e rode normalmente. Pela linha de comando:
+Abra no Android Studio e rode o módulo `app` (Android 7.0, API 24, ou superior). Pela linha de
+comando, com JDK 17 ou 21:
 
 ```bash
-JAVA_HOME=~/Library/Java/JavaVirtualMachines/jbr-21.0.11/Contents/Home ./gradlew :app:assembleDebug
+./gradlew :app:assembleDebug
 ```
 
-> O JBR que vem no Android Studio é Java 25 e o Gradle 8.13 não lê essa versão
-> (`IllegalArgumentException: 25.0.2`). Por isso o build usa o JDK 21.
+O `build.gradle.kts` raiz manda os arquivos de build para `~/AndroidBuilds/AppIdade/`, fora da
+pasta do projeto. Foi a saída para desenvolver num pendrive FAT32, onde o macOS cria arquivos
+`._nome` que quebram o `packageDebugResources`. O APK sai em
+`~/AndroidBuilds/AppIdade/app/outputs/apk/debug/app-debug.apk`.
 
-O `build.gradle.kts` raiz manda os arquivos intermediários para `~/AndroidBuilds/AppIdade/`,
-porque o projeto vive num volume FAT32 onde o macOS cria arquivos-sombra `._nome` que quebram
-o `packageDebugResources`. O APK sai em:
+## Autores
 
-```
-~/AndroidBuilds/AppIdade/app/outputs/apk/debug/app-debug.apk
-```
+Igor Moreira e Kaike Souza Silva.
